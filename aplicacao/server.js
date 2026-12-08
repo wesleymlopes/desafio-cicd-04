@@ -1,5 +1,5 @@
 import express from 'express';
-import giroPops from '@OWNER/giropops-strigus-girus';
+import giroPops from '@wesleymlopes/giropops-strigus-girus';
 
 const app = express();
 const PORT = process.env.PORT || 3000;

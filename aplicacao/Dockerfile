@@ -8,7 +8,7 @@ RUN npm config set //npm.pkg.github.com/:_authToken=$NODE_AUTH_TOKEN \
 
 WORKDIR /app
 COPY package*.json ./
-RUN npm install --package-lock-only --ignore-scripts && npm ci --omit=dev
+RUN npm install --omit=dev
 
 COPY . .
 EXPOSE 3000

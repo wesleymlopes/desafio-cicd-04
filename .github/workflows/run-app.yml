@@ -26,5 +26,5 @@ jobs:
         run: |
           IMAGE=ghcr.io/${{ github.repository }}/aplicacao:${IMAGE_TAG}
           docker pull "$IMAGE"
-          docker run -d -e NOME_ALUNO=${{vars.NOME_ALUNO}} "$IMAGE"
+          docker run -d -e NOME_ALUNO=${{vars.NOME_ALUNO}} -p 3000:3000 "$IMAGE"
           curl http://localhost:3000/
